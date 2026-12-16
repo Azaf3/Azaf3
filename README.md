@@ -36,6 +36,13 @@ Sou dev front-end em Brasília, formado em Análise e Desenvolvimento de Sistema
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://azaf3.github.io/precifica/"><img src="https://azaf3.github.io/portfolio/img/precifica-inicio.jpg" alt="Precifica 2027" /></a>
+<h4><a href="https://azaf3.github.io/precifica/">Precifica 2027</a> <sub>· projeto mais recente</sub></h4>
+Simulador de preços para a Reforma Tributária: a empresa sobe os XMLs das notas fiscais e vê, produto por produto, quanto cobrar de 2026 a 2033 para manter o lucro, e se vale mais o Simples puro ou o híbrido. Classifica os produtos com regras por NCM e IA.<br><sub>React 19 · TypeScript · Supabase · Edge Functions · IA (Gemini e Claude) · Vitest</sub><br><a href="https://azaf3.github.io/precifica/"><b>▶ Ver com dados de exemplo</b></a> · <a href="https://github.com/Azaf3/precifica">repositório</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://azaf3.github.io/aba/"><img src="https://azaf3.github.io/portfolio/img/aba.jpg" alt="ABA Alimentos e Distribuição" /></a>
 <h4><a href="https://azaf3.github.io/aba/">ABA Alimentos e Distribuição</a></h4>
